@@ -1,0 +1,3 @@
+# InvoiceFlow runs on the Python standard library only.
+# Optional: PDF support
+# pypdf>=5
